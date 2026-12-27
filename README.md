@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Aqilah's Portfolio (MVP)
 
 React + Vite single-page portfolio.
@@ -28,3 +29,7 @@ All text, links, projects and stack live in `src/data/site.js`.
 GitHub Pages instead: set `base: "/<repo-name>/"` in `vite.config.js` (not needed
 for a repo named `<username>.github.io`) and deploy the `dist` folder with a
 GitHub Actions workflow.
+=======
+# my-portofolio
+This is my portofolio website
+>>>>>>> 3601b781cf8e8c0d7e05152e71a7677d27617777
