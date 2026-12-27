@@ -4,9 +4,8 @@ export const profile = {
   name: "Aqilah",
   headline: "and I'm a current Master of IT Student at UNSW Sydney",
   email: "aqilahaz.works@gmail.com",
-  // TODO: replace with your real profile URLs
-  linkedin: "https://www.linkedin.com/in/YOUR-LINKEDIN/",
-  github: "https://github.com/YOUR-GITHUB",
+  linkedin: "https://www.linkedin.com/in/aqilah-aini-zahra/",
+  github: "https://github.com/aqilahaz",
 };
 
 export const education = [
@@ -33,8 +32,6 @@ export const certifications = [
   },
 ];
 
-// image: put a screenshot in /public/projects/ and set e.g. "/projects/twitter-bot.png"
-// link:  GitHub repo or live demo for that project
 export const projects = [
   { title: "Twitter Bot Detection", image: "", link: "#" },
   { title: "WAM to GPA Converter", image: "", link: "#" },
